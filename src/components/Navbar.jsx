@@ -1,18 +1,19 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import "./Navbar.css";
 const Navbar = () => {
   return (
     <div>
       <nav className="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
-        <a className="navbar-brand" href="/">
+        <div className="container-fluid">
+        <Link className="navbar-brand" to="/">
           NewsFunki
-        </a>
+        </Link>
         <button
           className="navbar-toggler"
           type="button"
-          data-toggle="collapse"
-          data-target="#navbarNavDropdown"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
           aria-controls="navbarNavDropdown"
           aria-expanded="false"
           aria-label="Toggle navigation"
@@ -23,7 +24,7 @@ const Navbar = () => {
           <ul className="navbar-nav">
             <li className="nav-item">
               <Link className="nav-link" to="/">
-                Home <span className="sr-only">(current)</span>
+                Home <span className="visually-hidden">(current)</span>
               </Link>
             </li>
             <li className="nav-item">
@@ -62,6 +63,7 @@ const Navbar = () => {
               </Link>
             </li>
           </ul>
+        </div>
         </div>
       </nav>
     </div>
