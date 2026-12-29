@@ -18,7 +18,7 @@ const Newsitems = (props) => {
         <p className="card-text">
           <small className="text-muted">
             by {!author ? "unknown" : author} on{" "}
-            {new Date(publish).toGMTString()}
+            {new Date(publish).toUTCString()}
           </small>
         </p>
         <h5 className="card-title">{itemTitle}</h5>
